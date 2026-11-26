@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "1bucPNpRY54=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ADRIAN\\Desktop\\Programa Ferreteria\\FerreteriaERP.Core\\FerreteriaERP.Core.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ADRIAN\\.nuget\\packages\\questpdf\\2026.9.2\\questpdf.2026.9.2.nupkg.sha512"
+  ],
+  "logs": []
+}
